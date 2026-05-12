@@ -2,10 +2,22 @@
 
 /**
  * Plugin Name: Smart Color Matcher
- * Description: AI-powered skin tone fashion recommendation plugin.
+ * Plugin URI: https://example.com/smart-color-matcher
+ * Description: AI-powered skin tone fashion recommendation plugin that detects skin tone from uploaded images and suggests matching fashion colors.
  * Version: 1.0.0
+ * Author: Abul Hasnat Tanvir
+ * Author URI: https://linuxbangla.com
+ * Requires at least: 6.0
+ * Tested up to: 6.9
+ * Requires PHP: 8.0
+ * License: GPL v2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: smart-color-matcher
+ * Domain Path: /languages
+ *
+ * @package SmartColorMatcher
  */
+
 
 if (!defined('ABSPATH')) {
     exit;
